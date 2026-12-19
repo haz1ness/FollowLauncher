@@ -1,49 +1,119 @@
-![Follow Launcher](cover.png)
-
 # Follow Launcher for Meta Quest 3
 
-[Releases](https://github.com/haz1ness/FollowLauncher/releases) · [Report an issue](https://github.com/haz1ness/FollowLauncher/issues) · [Русский](#русский)
+[**Download Preview 0.22.0 · APK**](https://github.com/haz1ness/FollowLauncher/releases/download/v0.22.0/FollowLauncher-Preview-0.22.0.apk) · [Русский](#русский) · [Release notes](https://github.com/haz1ness/FollowLauncher/releases) · [Report an issue](https://github.com/haz1ness/FollowLauncher/issues)
 
-Organize your games and Android apps in custom tabs, launch them from a floating library and keep a compatible 2D app in view as you turn your head. Choose a theme or customize tiles, icons and backgrounds. The interface is in Russian.
+**Keep an Android app in sight as you turn your head. Give each VR game its own graphics settings and see how it runs.** Follow Launcher combines floating AR windows, a game profile editor and a live performance monitor in one free Quest 3 launcher.
 
-## Getting started
+## AR windows that follow you
 
-The first GitHub release is in preparation. Once it is available, follow these steps.
+Miss the floating app mode from earlier Quest software? **Follow** recreates that experience inside the launcher using OpenXR passthrough. Open a video, look across the room and the player stays in view. Pin the window when you want it to stay put. You can still see the room around it.
 
-1. Download the **Preview APK** from Releases. Install it with an APK installer on your headset or run `adb install -r FollowLauncher-Preview-0.22.0.apk` on a computer connected to your headset via authorized USB debugging.
-2. Open **Follow Launcher Preview**. Pick a game or add shortcuts to a tab. Hold an app tile for more actions.
-3. For updates, open **Настройки → О приложении → Проверить обновления**. Review the release before installing it.
+| Choose an app in Follow | Adjust its position, size and opacity |
+|:---:|:---:|
+| [![Floating app library](follow.png)](follow.png) | [![Follow window controls](window.png)](window.png) |
 
-Preview uses the package `app.followlauncher.preview`. If you already use Preview, install over it to keep your data. Back up your settings in **Файлы и система** first.
+- **Watch and browse side by side.** Keep a video open next to a browser. Swap the two windows or switch to a mini player.
+- **Control the app.** Hold a tile and choose **Follow + · Controls**. With Shizuku you can tap, scroll and type a search using the floating keyboard. Regular Follow is view-only.
+- **Make it fit.** Rotate a single window to portrait, adjust the distance or dim it when the pointer moves away. The launcher remembers placement for each app and orientation.
 
-## Optional features
+Follow runs in its own mixed reality space. It does not place Android apps over an unrelated VR game. App compatibility varies, and protected video may appear blank.
 
-- Shizuku enables advanced controls, including per-game graphics profiles and additional performance data. Basic library features work without it.
-- VR overlays and performance counters depend on Horizon OS and the game. A dash means no recent reading is available. Follow measures window updates. It cannot measure a game's internal frame rate from a 2D window.
-- Online artwork lookup is optional. When enabled it requests game artwork using package names. GitHub is contacted when you check for updates.
+## Tune each game, then check the result
 
-For bug reports, include the headset, Horizon OS version, launcher version and steps to reproduce. Remove personal data from screenshots and logs.
+Want sharper text in a cockpit or smoother motion in a rhythm game? Hold the game tile, open **Graphics optimization** and pick a profile. Launch that game from Follow Launcher to apply its settings through Shizuku. Other games keep their own profiles.
+
+| Five presets | Custom profile |
+|:---:|:---:|
+| [![Power saver, Performance, Balanced, HD and HD+](profiles.png)](profiles.png) | [![Render scale, refresh rate, FFR, CPU and GPU](custom.png)](custom.png) |
+
+Start with **Balanced**. Try **Performance** for a 90 Hz display target, **HD** or **HD+** for finer detail, or **Power saver** for a lighter workload. Save a custom setup as a template for other games.
+
+- Adjust render scale from **70% to 200%**, select **72, 80, 90 or 120 Hz**, and vary peripheral detail with fixed foveated rendering (FFR).
+- Leave CPU and GPU on Auto for normal play. Manual levels 0–4 are available separately for short tests, with a warning before saving. Higher settings can increase heat and battery use. Games and firmware can override requests.
+
+### See what changed
+
+<img align="right" width="290" src="monitor.png" alt="Detailed performance panel with simulated readings">
+
+Tap the clock → **Performance**. Choose an FPS counter, a compact panel or a detailed graph. Follow Launcher has its own monitor and works without OVR Metrics Tool.
+
+Check game FPS against display refresh rate, watch CPU and GPU load and temperatures, and see memory, battery and per-eye resolution when available. Review the last session after you exit or compare two FPS logs in CSV format.
+
+The sample panel uses **simulated data**. An ≈ marks an estimate. A dash means no recent reading. VR monitoring needs Shizuku and some games hide overlays. In Follow, FPS measures window updates.
+
+<br clear="all">
+
+## A library built around your habits
+
+[![Amber theme with custom app icons and tabs](library.png)](library.png)
+
+- **Organize in batches.** Select several tiles and add them to a tab or folder. Pin favorites to the bottom, create website shortcuts and choose a startup tab.
+- **See what's running.** Open Running to switch apps or close a stuck app with confirmation. Force stop requires Shizuku.
+- **Change the whole interface.** Seven themes style the wallpaper, tiles, menus, buttons and Follow windows together. Save three custom looks. Pick your own colors, icon size, corner radius and artwork, or use one of 160 built-in icons.
+
+<details>
+<summary>Settings and themes · Настройки и темы</summary>
+
+| Settings | Themes |
+|:---:|:---:|
+| [![Settings](settings.png)](settings.png) | [![Theme picker](themes.png)](themes.png) |
+
+</details>
+
+## Get started
+
+1. Download **FollowLauncher-Preview-0.22.0.apk** from [Releases](https://github.com/haz1ness/FollowLauncher/releases) and install it on Quest 3. With USB debugging already authorized, use `adb install -r FollowLauncher-Preview-0.22.0.apk`. The two GitHub archives contain project documentation and images.
+2. Open **Follow Launcher Preview**. Pick **Settings → Language** for English or Russian. For interactive Follow +, graphics profiles and VR monitoring, set up Shizuku from Settings on the headset.
+3. Check **Settings → About → Check for updates**. Install future Preview builds over the existing app. Back up your settings in **Files and system** first.
 
 ## Русский
 
-[Все выпуски](https://github.com/haz1ness/FollowLauncher/releases) · [Сообщить об ошибке](https://github.com/haz1ness/FollowLauncher/issues)
+[**Скачать Preview 0.22.0 · APK**](https://github.com/haz1ness/FollowLauncher/releases/download/v0.22.0/FollowLauncher-Preview-0.22.0.apk) · [Все выпуски](https://github.com/haz1ness/FollowLauncher/releases) · [Сообщить об ошибке](https://github.com/haz1ness/FollowLauncher/issues)
 
-Follow Launcher объединяет VR-игры и Android-приложения на Quest 3. Разложи ярлыки по вкладкам, выбери тему и настрой плитки. В режиме Follow окно совместимого 2D-приложения следует за поворотом головы.
+**Помнишь AR-режим приложений в старых прошивках Quest?** В Follow Launcher можно снова открыть видео поверх реальной комнаты и повернуть голову, не потеряв окно из виду. А для VR-игр можно отдельно настроить графику и сразу увидеть, как изменились FPS, нагрузка и нагрев.
 
-Первый выпуск для GitHub готовится. После публикации выполни следующие шаги.
+### Окно перед глазами
 
-1. Установи APK на шлем. Если Preview уже установлен, сохрани резервную копию в «Файлы и система» и обнови приложение поверх старой версии.
-2. Открой **Follow Launcher Preview**. Удерживай плитку приложения, чтобы увидеть дополнительные действия.
-3. Следующие версии можно проверить в **Настройки → О приложении → Проверить обновления**.
+- Открой ролик в **Follow**. Окно следует за поворотом головы. Хочешь оставить его на одном месте — закрепи. Рядом можно открыть браузер, поменять окна местами или свернуть видео в мини-плеер.
+- Для управления удерживай плитку → **Follow + · Управление** → **Запустить через Shizuku**. Подтверди картинку кнопкой «Вижу». Теперь можно нажимать на кнопки, прокручивать страницы и вводить запросы с виртуальной клавиатуры.
+- Поверни одиночное окно вертикально, измени размер, расстояние и прозрачность. Лаунчер запомнит положение для каждого приложения и ориентации.
 
-Для библиотеки Shizuku не требуется. Он нужен для расширенных функций, включая профили графики и дополнительные показатели производительности. Видимость панели в VR и доступность датчиков зависят от игры и прошивки. Включение онлайн-каталога отправляет имена пакетов для поиска обложек. Проверка обновлений обращается к GitHub.
+Это собственный AR-режим лаунчера с обзором комнаты через камеры Quest. Он работает в отдельном пространстве. Открыть такое окно поверх другой VR-игры нельзя. Обычный Follow служит для просмотра. Совместимость зависит от приложения, защищённое видео может не отображаться.
 
-Для сообщения об ошибке укажи модель шлема, версию Horizon OS и приложения, а также шаги для повторения проблемы. Перед публикацией скрой личные данные.
+[Окно Follow](follow.png) · [Настройки окна](window.png)
 
-## Support development · Поддержать разработку
+### Свой режим производительности для каждой игры
 
-[Tribute in a browser · Через браузер](https://web.tribute.tg/d/WTG) · [Telegram](https://t.me/tribute/app?startapp=dWTG)
+Удерживай плитку игры → **Оптимизация графики**. Начни с «Баланса». Для ритм-игры попробуй «Производительность» с частотой экрана 90 Гц. Для мелких надписей в кабине симулятора попробуй HD или HD+. Для меньшей нагрузки есть «Экономия». Профиль применяется через Shizuku при запуске игры из лаунчера.
 
-Donations are optional. Все функции доступны без доната.
+В своём профиле можно менять масштаб рендера от **70 до 200%**, частоту экрана **72, 80, 90 или 120 Гц** и детализацию по краям кадра (FFR). Удачные настройки можно сохранить как шаблон. Для коротких тестов доступны отдельные уровни CPU и GPU от 0 до 4 с предупреждением. Для обычной игры оставь «Авто». Ручные уровни могут увеличить нагрев и расход заряда. Игра или прошивка могут переопределить параметры.
 
-Third-party licenses for OpenXR, Shizuku API and Lucide are included in the APK. Лицензии компонентов входят в APK.
+[Профили](profiles.png) · [Ручная настройка](custom.png) · [Монитор](monitor.png)
+
+### Проверяй результат прямо в шлеме
+
+Нажми на часы → **Производительность**. Выбери счётчик FPS, компактную панель или подробный график. Встроенный монитор работает без OVR Metrics Tool. Он показывает частоту кадров, загрузку и температуру CPU и GPU, память, заряд и разрешение на глаз, когда эти данные доступны. После игры можно открыть отчёт за последний сеанс или сравнить два CSV-файла с FPS.
+
+Для мониторинга VR-игр нужен Shizuku. Некоторые игры и прошивки скрывают панель. Знак ≈ означает оценку, прочерк — отсутствие свежих данных. В Follow измеряется частота обновления окна.
+
+### Библиотека под себя
+
+Выдели сразу несколько приложений и перенеси ярлыки на вкладку или в папку. Закрепи любимые приложения внизу, добавь сайты и выбери стартовую вкладку. На вкладке «Запущенные» можно переключиться на приложение или принудительно закрыть его через Shizuku с подтверждением.
+
+Семь готовых тем меняют фон, плитки, кнопки, меню и окно Follow. Есть три места для своих тем, палитра, 160 значков, настройка размера иконок и скругления. Можно поставить свою картинку или включить загрузку обложек игр.
+
+[Библиотека](library.png) · [Темы](themes.png) · [Настройки](settings.png)
+
+### Установка и обновления
+
+1. Установи APK на Quest 3. Если уже пользуешься Preview, сохрани резервную копию в «Файлы и система» и установи обновление поверх старой версии.
+2. Выбери **Settings → Language → Русский**. Личные названия вкладок и ярлыков сохранятся. Для расширенных функций открой настройки Shizuku прямо на шлеме.
+3. Новые версии проверяй в **Настройки → О приложении → Проверить обновления**.
+
+---
+
+**Screenshots · Скриншоты.** Android UI tests use sample apps and simulated readings. Снимки получены в тестах интерфейса. Приложения и показания демонстрационные.
+
+**Privacy · Данные.** Optional artwork lookup sends package names to the catalog. Update checks contact GitHub. При включённом поиске обложек в каталог отправляются имена пакетов. Проверка обновлений обращается к GitHub.
+
+**Support development · Поддержать разработку** — [Tribute](https://web.tribute.tg/d/WTG) · [Telegram](https://t.me/tribute/app?startapp=dWTG). All features are free. Все функции доступны бесплатно.
