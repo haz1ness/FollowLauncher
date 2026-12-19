@@ -1,6 +1,6 @@
 # Follow Launcher for Meta Quest 3
 
-[**Download Preview 0.22.0 · APK**](https://github.com/haz1ness/FollowLauncher/releases/download/v0.22.0/FollowLauncher-Preview-0.22.0.apk) · [Русский](#русский) · [Release notes](https://github.com/haz1ness/FollowLauncher/releases) · [Report an issue](https://github.com/haz1ness/FollowLauncher/issues)
+[**Download Preview 0.24.0 · APK**](https://github.com/haz1ness/FollowLauncher/releases/download/v0.24.0/FollowLauncher-Preview-0.24.0.apk) · [Русский](#русский) · [Release notes](https://github.com/haz1ness/FollowLauncher/releases) · [Report an issue](https://github.com/haz1ness/FollowLauncher/issues)
 
 **Keep an Android app in sight as you turn your head. Give each VR game its own graphics settings and see how it runs.** Follow Launcher combines floating AR windows, a game profile editor and a live performance monitor in one free Quest 3 launcher.
 
@@ -36,8 +36,6 @@ Start with **Balanced**. Try **Performance** for a 90 Hz display target, **HD** 
 Try the same scene twice, first on **Balanced**, then on **HD**. Check **FPS** against the display refresh rate. If the view looks sharper but the frame rate dips, try a lower render scale. The built-in [performance panel](monitor.png) also shows load, temperature, memory and battery. Compare two FPS logs in CSV format or review your last session.
 
 ### Custom monitoring · Preview 0.24.0
-
-> A look at the new controls. The 0.22.0 APK linked above has the earlier monitor.
 
 <img align="right" width="325" src="game-monitor.png" alt="Game sample with an FPS graph, CPU and GPU load, temperature and battery">
 
@@ -76,13 +74,13 @@ The images use sample data. The graph holds up to 45 readings. **≈** marks an 
 
 ## Get started
 
-1. Download **FollowLauncher-Preview-0.22.0.apk** from [Releases](https://github.com/haz1ness/FollowLauncher/releases) and install it on Quest 3. With USB debugging already authorized, use `adb install -r FollowLauncher-Preview-0.22.0.apk`. The two GitHub archives contain project documentation and images.
+1. Download **FollowLauncher-Preview-0.24.0.apk** from [Releases](https://github.com/haz1ness/FollowLauncher/releases) and install it on Quest 3. With USB debugging already authorized, use `adb install -r FollowLauncher-Preview-0.24.0.apk`. The two GitHub archives contain project documentation and images.
 2. Open **Follow Launcher Preview**. Pick **Settings → Language** for English or Russian. For interactive Follow +, graphics profiles and VR monitoring, set up Shizuku from Settings on the headset.
 3. Check **Settings → About → Check for updates**. Install future Preview builds over the existing app. Back up your settings in **Files and system** first.
 
 ## Русский
 
-[**Скачать Preview 0.22.0 · APK**](https://github.com/haz1ness/FollowLauncher/releases/download/v0.22.0/FollowLauncher-Preview-0.22.0.apk) · [Все выпуски](https://github.com/haz1ness/FollowLauncher/releases) · [Сообщить об ошибке](https://github.com/haz1ness/FollowLauncher/issues)
+[**Скачать Preview 0.24.0 · APK**](https://github.com/haz1ness/FollowLauncher/releases/download/v0.24.0/FollowLauncher-Preview-0.24.0.apk) · [Все выпуски](https://github.com/haz1ness/FollowLauncher/releases) · [Сообщить об ошибке](https://github.com/haz1ness/FollowLauncher/issues)
 
 **Помнишь AR-режим приложений в старых прошивках Quest?** В Follow Launcher можно снова открыть видео поверх реальной комнаты и повернуть голову, не потеряв окно из виду. А для VR-игр можно отдельно настроить графику и сразу увидеть, как изменились FPS, нагрузка и нагрев.
 
@@ -109,8 +107,6 @@ The images use sample data. The graph holds up to 45 readings. **≈** marks an 
 Пройди один и тот же участок на «Балансе» и в HD. Сравни FPS игры с частотой экрана. Если изображение стало чётче, но появились просадки, попробуй уменьшить масштаб рендера. Встроенный монитор показывает нагрузку, нагрев, память и заряд. После игры можно открыть последний отчёт или сравнить два CSV-файла с FPS.
 
 ### Настройка мониторинга · Preview 0.24.0
-
-> Здесь показана новая версия монитора. В APK 0.22.0 по ссылке выше доступна предыдущая версия.
 
 1. Подключи **Shizuku**, удерживай плитку VR-игры и выбери **«Играть с монитором»**.
 2. Нажми **«Свернуть»**, чтобы убрать окно лаунчера. Замеры продолжатся в фоне.
