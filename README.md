@@ -31,17 +31,31 @@ Start with **Balanced**. Try **Performance** for a 90 Hz display target, **HD** 
 - Adjust render scale from **70% to 200%**, select **72, 80, 90 or 120 Hz**, and vary peripheral detail with fixed foveated rendering (FFR).
 - Leave CPU and GPU on Auto for normal play. Manual levels 0–4 are available separately for short tests, with a warning before saving. Higher settings can increase heat and battery use. Games and firmware can override requests.
 
-### See what changed
+### What changed after tuning?
 
-<img align="right" width="290" src="monitor.png" alt="Detailed performance panel with simulated readings">
+Try the same scene twice, first on **Balanced**, then on **HD**. Check **FPS** against the display refresh rate. If the view looks sharper but the frame rate dips, try a lower render scale. The built-in [performance panel](monitor.png) also shows load, temperature, memory and battery. Compare two FPS logs in CSV format or review your last session.
 
-Tap the clock → **Performance**. Choose an FPS counter, a compact panel or a detailed graph. Follow Launcher has its own monitor and works without OVR Metrics Tool.
+### Custom monitoring · Preview 0.24.0
 
-Check game FPS against display refresh rate, watch CPU and GPU load and temperatures, and see memory, battery and per-eye resolution when available. Review the last session after you exit or compare two FPS logs in CSV format.
+> A look at the new controls. The 0.22.0 APK linked above has the earlier monitor.
 
-The sample panel uses **simulated data**. An ≈ marks an estimate. A dash means no recent reading. VR monitoring needs Shizuku and some games hide overlays. In Follow, FPS measures window updates.
+<img align="right" width="325" src="game-monitor.png" alt="Game sample with an FPS graph, CPU and GPU load, temperature and battery">
+
+1. Connect **Shizuku**, hold a VR game tile and choose **Play with monitor**.
+2. Select **Minimize** to put the launcher away while it keeps sampling in the background.
+3. Reopen Follow Launcher from Navigator to see the last available game sample and its time. Use **⚙** to edit the panel without restarting the game.
+
+The monitor uses the launcher window. It does not need a permanent overlay in the game.
 
 <br clear="all">
+
+| Design | Metrics |
+|:---:|:---:|
+| [![Panel colors, transparency and Follow size](monitor-design.png)](monitor-design.png) | [![Custom set of metrics and optional FPS graph](monitor-metrics.png)](monitor-metrics.png) |
+
+Open **Clock → Performance → Panel appearance**. Choose a preset or build your own panel from **16 metrics** and an optional FPS graph. Set the background transparency from 0 to 100%, pick separate accent and background colors, or use your theme. In Follow you can also choose a corner and a size.
+
+The images use sample data. The graph holds up to 45 readings. **≈** marks an estimate, including per-eye resolution calculated from render scale. **—** means a reading is unavailable. Follow reports window updates. CPU and GPU load refer to the headset as a whole.
 
 ## A library built around your habits
 
@@ -90,11 +104,25 @@ The sample panel uses **simulated data**. An ≈ marks an estimate. A dash means
 
 [Профили](profiles.png) · [Ручная настройка](custom.png) · [Монитор](monitor.png)
 
-### Проверяй результат прямо в шлеме
+### Как проверить результат
 
-Нажми на часы → **Производительность**. Выбери счётчик FPS, компактную панель или подробный график. Встроенный монитор работает без OVR Metrics Tool. Он показывает частоту кадров, загрузку и температуру CPU и GPU, память, заряд и разрешение на глаз, когда эти данные доступны. После игры можно открыть отчёт за последний сеанс или сравнить два CSV-файла с FPS.
+Пройди один и тот же участок на «Балансе» и в HD. Сравни FPS игры с частотой экрана. Если изображение стало чётче, но появились просадки, попробуй уменьшить масштаб рендера. Встроенный монитор показывает нагрузку, нагрев, память и заряд. После игры можно открыть последний отчёт или сравнить два CSV-файла с FPS.
 
-Для мониторинга VR-игр нужен Shizuku. Некоторые игры и прошивки скрывают панель. Знак ≈ означает оценку, прочерк — отсутствие свежих данных. В Follow измеряется частота обновления окна.
+### Настройка мониторинга · Preview 0.24.0
+
+> Здесь показана новая версия монитора. В APK 0.22.0 по ссылке выше доступна предыдущая версия.
+
+1. Подключи **Shizuku**, удерживай плитку VR-игры и выбери **«Играть с монитором»**.
+2. Нажми **«Свернуть»**, чтобы убрать окно лаунчера. Замеры продолжатся в фоне.
+3. Открой Follow Launcher через Navigator. У последнего доступного замера из игры указано время. Нажми **⚙**, чтобы изменить вид панели без перезапуска игры.
+
+[![Замер из игры, график FPS, нагрузка, температуры и заряд](game-monitor.png)](game-monitor.png)
+
+В разделе **«Часы → Производительность → Вид панели»** можно выбрать готовый режим или собрать свой из **16 показателей** и графика FPS. Прозрачность фона регулируется от 0 до 100%. Для фона и акцента можно выбрать свои цвета или оставить цвета темы. В Follow настраиваются также размер и угол размещения панели.
+
+[Оформление](monitor-design.png) · [Выбор показателей](monitor-metrics.png)
+
+На снимках пример с тестовыми данными. График вмещает до 45 замеров. Знак **≈** означает оценку, в том числе для разрешения на глаз по масштабу рендера. Прочерк означает, что свежих данных нет. В Follow измеряется частота обновления окна. Нагрузка CPU и GPU относится ко всему шлему.
 
 ### Библиотека под себя
 
